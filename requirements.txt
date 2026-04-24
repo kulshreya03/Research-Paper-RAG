@@ -1,0 +1,12 @@
+easyocr
+pymupdf 
+paddleocr 
+pillow
+pypdf
+easyocr
+sentence-transformers
+qdrant_client
+python-dotenv
+langchain_google_genai
+langchain_core
+langchain
